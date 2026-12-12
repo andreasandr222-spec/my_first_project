@@ -6,11 +6,9 @@
 balance = 0
 income = int(input("Δώσε το αρχικό ποσό που έλαβες ή ξόδεψες (μηδέν για έξοδο): "))
 
-# Data processing
+# Data processing and output
 while income != 0:
     balance += income
     print("Το υπόλοιπο σου είναι: ", balance)
     income = int(input("Δώσε το επόμενο ποσό που έλαβες ή ξόδεψες (μηδέν για έξοδο): "))
-
-# Data output
-print("Το τελικό υπόλοιπο σου είναι: ", balance)
+    print("Το τελικό υπόλοιπο σου είναι: ", balance)

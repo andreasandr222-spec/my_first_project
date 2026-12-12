@@ -3,7 +3,7 @@
 # Data input
 i = 1
 
-# Data processing
+# Data processing and output
 while i <= 0:
     print("Δεν μπαίνει στη while")
 
